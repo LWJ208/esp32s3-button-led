@@ -18,6 +18,7 @@
 | `STATUS` | `LED=1 COUNT=0` |  |  |
 | `RESET` | `OK COUNT=0` |  |  |
 | `OFF` | `OK LED=0` |  |  |
+| `HELP` | `HELP: ON OFF STATUS RESET` |  |  |
 | `UNKNOWN` | `ERR` |  |  |
 
 ## 按键
