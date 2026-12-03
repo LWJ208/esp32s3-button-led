@@ -46,6 +46,9 @@ void processLine() {
   } else if (line == "RESET") {
     count = 0;
     Serial.println("OK COUNT=0");
+  } else if (line == "HELP") {
+    // 只提示用法，不改变 LED 与计数
+    Serial.println("HELP: ON OFF STATUS RESET");
   } else {
     Serial.println("ERR");
   }
