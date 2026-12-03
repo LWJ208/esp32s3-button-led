@@ -53,6 +53,7 @@ ESP32-S3 串口控制小灯与按键计数器。深蓝电控组第二轮考核 �
 | `OFF` | 熄灭 LED，不改计数 | `OK LED=0` |
 | `STATUS` | 读取当前状态 | `LED=0 COUNT=0` |
 | `RESET` | 计数清零，不改 LED | `OK COUNT=0` |
+| `HELP` | 输出四条命令的用法，不改状态 | `HELP: ON OFF STATUS RESET` |
 | 其他内容 | 忽略并报错 | `ERR` |
 
 按键事件额外输出一行：`BUTTON COUNT=n LED=x`。命令区分大小写，空行忽略，
